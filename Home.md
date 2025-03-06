@@ -16,7 +16,6 @@ The vehicle must have a functional external lighting system, including:
 * Red rear brake lights
 
 * Red rear running lights
----
 
 * Any individual light element must have a minimum dimension of 25 mm height or width, regardless
 of the light’s shape, and must be symmetrically placed on the vehicle to ensure clear visibility.
