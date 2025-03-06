@@ -30,4 +30,8 @@ requirements for visibility and safety. For instance, rear lighting that covers 
 vehicle is acceptable if it clearly fulfils the roles of brake lights, running lights, and turn indicators.
 
 
+***
 
+Com essas informações, o projeto visa adequar periféricos para isso.
+Portanto, o código possibilita ligar / desligar os faróis, luzes de freio e setas, incluindo o pisca alerta. 
+***
