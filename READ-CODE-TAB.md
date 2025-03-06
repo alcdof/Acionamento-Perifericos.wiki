@@ -1,1 +1,1 @@
-# You can read the Wiki file on the "code" tab! / Você pode ler o arquivo Wiki na aba "código"!
+## Você pode ler o arquivo Wiki [aqui](https://github.com/alcdof/Acionamento-Perifericos/blob/main/Wiki.md)! 
